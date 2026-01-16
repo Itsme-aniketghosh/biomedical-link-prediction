@@ -2,8 +2,6 @@
 
 A comparative study of link prediction methods on the BioRED biomedical knowledge graph, combining classical machine learning with explainable multi-hop reasoning to discover hidden relationships in biomedical literature.
 
-**Authors:** Aniket Ghosh & Jeena Shrestha (Northeastern University)
-
 ---
 
 ## Course Information
